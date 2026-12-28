@@ -1,5 +1,46 @@
 [
     {
+        "member_id": "GCL-2026-STU-15B47",
+        "full_name": "Aarav Sharma",
+        "email": "aarav.sharma@example.edu",
+        "phone": "9876543210",
+        "password_hash": "$2y$10$f8PVe2HFBEo88UcpzdOCx.1c1Zh561VVscjlG3dZ.xC3JSgQpZ4qG",
+        "dob": "2002-05-15",
+        "age": 24,
+        "gender": "Male",
+        "membership_type": "student",
+        "membership_label": "Student",
+        "sub_category": "Undergraduate (BE \/ B.Tech \/ B.Sc)",
+        "branch": "Main Central Wing",
+        "duration_months": 12,
+        "duration_label": "12 Months (Annual) — 10% Off",
+        "start_date": "2026-12-28",
+        "expiry_date": "2027-12-28",
+        "reminder_date": "2027-12-14",
+        "days_valid": 365,
+        "max_books": 5,
+        "loan_days": 14,
+        "addons": [
+            {
+                "id": "ejournals",
+                "name": "Digital E-Journals & Research Portal",
+                "fee": 150,
+                "billing": "flat",
+                "note": "Remote access to IEEE, ACM & JSTOR archives"
+            }
+        ],
+        "address": "42 Palace Road, Vijayanagar, Mysuru 570012",
+        "monthly_rate": 100,
+        "base_fee": 1200,
+        "discount_pct": 10,
+        "discount_amount": 120,
+        "addons_fee": 150,
+        "registration_fee": 50,
+        "deposit_amount": 200,
+        "total_fee": 1480,
+        "created_at": "2026-12-28 17:49:03"
+    },
+    {
         "member_id": "GCL-2026-SEN-32DFE",
         "full_name": "bvhgfh",
         "email": "bft@gmail.com",
