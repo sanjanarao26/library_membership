@@ -1,0 +1,143 @@
+{
+  "libraryName": "Granthalaya Central Library",
+  "registrationFee": 50,
+  "gstPercent": 0,
+  "plans": [
+    {
+      "id": "student",
+      "name": "Student",
+      "description": "For enrolled UG, PG, and research scholars with a valid college ID.",
+      "monthlyRate": 100,
+      "deposit": 200,
+      "maxBooks": 5,
+      "loanDays": 14,
+      "badgeColor": "#1d5b4c",
+      "subCategories": [
+        "Undergraduate (BE / B.Tech / B.Sc)",
+        "Postgraduate (M.Tech / MCA / M.Sc)",
+        "PhD / Research Scholar",
+        "Diploma / Pre-University"
+      ]
+    },
+    {
+      "id": "faculty",
+      "name": "Faculty / Staff",
+      "description": "Academic faculty, laboratory staff, and university researchers.",
+      "monthlyRate": 150,
+      "deposit": 0,
+      "maxBooks": 10,
+      "loanDays": 30,
+      "badgeColor": "#284b7a",
+      "subCategories": [
+        "Professor / Associate Professor",
+        "Assistant Professor / Lecturer",
+        "Lab Instructor / Technical Staff",
+        "Administrative Staff"
+      ]
+    },
+    {
+      "id": "general",
+      "name": "General Public",
+      "description": "Open to city residents, professionals, and independent learners.",
+      "monthlyRate": 220,
+      "deposit": 500,
+      "maxBooks": 4,
+      "loanDays": 14,
+      "badgeColor": "#6b3e26",
+      "subCategories": [
+        "Working Professional",
+        "Independent Researcher / Writer",
+        "Competitive Exam Aspirant",
+        "Homemaker / General Reader"
+      ]
+    },
+    {
+      "id": "alumni",
+      "name": "Alumni",
+      "description": "Graduates retaining lifelong access to our academic collections.",
+      "monthlyRate": 160,
+      "deposit": 300,
+      "maxBooks": 4,
+      "loanDays": 21,
+      "badgeColor": "#5c3d6e",
+      "subCategories": [
+        "Recent Graduate (Last 3 Years)",
+        "Alumni Association Member",
+        "Life Member Alumni"
+      ]
+    },
+    {
+      "id": "senior",
+      "name": "Senior Citizen",
+      "description": "Concessional reading and borrowing privileges for ages 60+.",
+      "monthlyRate": 80,
+      "deposit": 150,
+      "maxBooks": 4,
+      "loanDays": 21,
+      "badgeColor": "#8a5a18",
+      "subCategories": [
+        "Retired Educator",
+        "Retired Government / Public Sector",
+        "Senior Community Reader (60+)"
+      ]
+    }
+  ],
+  "durations": [
+    {
+      "months": 3,
+      "label": "3 Months (Quarterly)",
+      "discountPercent": 0
+    },
+    {
+      "months": 6,
+      "label": "6 Months (Half-Yearly) — 5% Off",
+      "discountPercent": 5
+    },
+    {
+      "months": 12,
+      "label": "12 Months (Annual) — 10% Off",
+      "discountPercent": 10
+    },
+    {
+      "months": 24,
+      "label": "24 Months (2 Years) — 18% Off",
+      "discountPercent": 18
+    }
+  ],
+  "addons": [
+    {
+      "id": "ejournals",
+      "name": "Digital E-Journals & Research Portal",
+      "fee": 150,
+      "billing": "flat",
+      "note": "Remote access to IEEE, ACM & JSTOR archives"
+    },
+    {
+      "id": "study_cabin",
+      "name": "Quiet Study Cabin Priority Pass",
+      "fee": 250,
+      "billing": "flat",
+      "note": "Reserved power-outlet desk during exam weeks"
+    },
+    {
+      "id": "home_delivery",
+      "name": "Campus / Doorstep Book Delivery",
+      "fee": 200,
+      "billing": "flat",
+      "note": "Twice-monthly pickup & drop within 10 km"
+    },
+    {
+      "id": "rare_archives",
+      "name": "Rare Manuscripts & Reading Room Pass",
+      "fee": 100,
+      "billing": "flat",
+      "note": "Supervised access to heritage & special collections"
+    }
+  ],
+  "branches": [
+    "Main Central Wing",
+    "Engineering & Technology Block",
+    "Science & Reference Annex",
+    "City Heritage Branch"
+  ]
+}

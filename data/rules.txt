@@ -1,0 +1,32 @@
+GRANTHALAYA CENTRAL LIBRARY — MEMBERSHIP RULES & BORROWING POLICY
+(Loaded dynamically via jQuery $.ajax() from data/rules.txt)
+--------------------------------------------------------------------
+
+1. ELIGIBILITY & IDENTIFICATION
+   - Applicants must be at least 16 years old to register independently.
+   - Senior Citizen concessional membership applies to applicants aged 60 and above.
+   - A valid government or institutional photo ID must be shown on first card pickup.
+
+2. CARD VALIDITY & RENEWAL
+   - Membership activates on the chosen Start Date and expires automatically at
+     the end of the selected duration (3, 6, 12, or 24 months), computed strictly
+     by server-side date arithmetic in PHP.
+   - Members receive a renewal reminder 14 days before the expiry date.
+   - Library cards are non-transferable and remain the property of the library.
+
+3. BORROWING LIMITS & LATE FINES
+   - Borrowing quota depends on membership tier (Student: 5, Faculty: 10,
+     General/Alumni/Senior: 4 books at a time).
+   - Overdue books attract a late fine of Rs. 5 per book per day after the due date.
+   - Reference volumes, rare manuscripts, and current periodicals are strictly for
+     in-library reading unless covered by special permission.
+
+4. REFUNDABLE DEPOSIT & CANCELLATION
+   - Refundable security deposits are returned in full upon clearance of all dues
+     and surrender of the physical membership card.
+   - One-time registration fees and optional digital add-ons are non-refundable.
+
+5. PRIVACY & PASSWORD SECURITY
+   - Passwords are never stored or displayed in plain text; they are securely
+     hashed on the server using PHP password_hash() (bcrypt/default algorithm).
+   - Personal contact information is used solely for library notices and receipts.
